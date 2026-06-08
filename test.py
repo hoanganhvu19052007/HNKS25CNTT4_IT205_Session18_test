@@ -206,7 +206,7 @@ def statistical_rank(students):
     count_rather = 0
     count_medium = 0
     count_weak = 0
-    for student in list:
+    for student in students:
         if student["rank"] == "Giỏi":
             count_good += 1
         elif student["rank"] == "Khá":
